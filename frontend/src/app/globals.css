@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #e6ecf3;
+  --bg-surface: #f1f5f9;
+  --bg-card: #ffffff;
+  --ink-primary: #0f172a;
+  --ink-muted: #475569;
+  --accent-navy: #0b1f3a;
+  --accent-blue: #1d4ed8;
+  --accent-sky: #38bdf8;
+  --border-subtle: #cbd5e1;
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 0%, rgba(29, 78, 216, 0.14), transparent 42%),
+    radial-gradient(circle at 90% 10%, rgba(56, 189, 248, 0.12), transparent 38%),
+    var(--bg-canvas);
+  color: var(--ink-primary);
+}
